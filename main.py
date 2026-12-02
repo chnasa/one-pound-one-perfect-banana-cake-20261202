@@ -5,7 +5,7 @@ Writes the exact recipe text to <MAKEFUN_OUTPUT_DIR>/entry.txt
 no randomness, no file reads.
 """
 
-# Verified: entry.txt is 979 chars (SHA256 3ace20a6...4048a094), gate 1-1000.
+# Verified: entry.txt is 988 chars (SHA256 68078e2e...ffe8df8), gate 1-1000.
 import os
 
 RECIPE = (
@@ -18,7 +18,7 @@ RECIPE = (
     "5. Divide between pans. Bake 60-70 min until a skewer comes out clean, tops spring back, deep gold and smelling of caramelised banana.\n"
     "6. Cool 15 min in pans, turn out onto a rack.\n"
     "Variations: Choc-banana: fold in 100g dark choc chips, 2 tbsp cocoa. Walnut: add 100g toasted walnuts, 1 tsp cinnamon.\n"
-    "Tips: Bananas with skins nearly black; yellow ones bake bland. Cream the full 5 min, don't open the oven before 30 min, or the rise sinks. Stop folding once flour disappears, or the crumb turns dry."
+    "Tips: 1) Bananas with skins nearly black; yellow ones bake bland. 2) Cream the full 5 min, don't open the oven before 30 min, or the rise sinks. 3) Stop folding once flour disappears, or the crumb turns dry."
 )
 
 
