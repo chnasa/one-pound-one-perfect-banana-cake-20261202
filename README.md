@@ -7,7 +7,7 @@
 A make.fun entry for the bounty **One Pound, One Perfect Banana Cake**: a classic
 banana cake built on one pound each of plain flour, butter, sugar, eggs and very
 ripe bananas (454g each), baked in two 9x5-in loaf pans at 175C (350F) for 60–70
-minutes, with two variations and three tips, in 979 characters.
+minutes, with two variations and three tips, in 988 characters.
 
 ## Run
 
@@ -27,5 +27,5 @@ cat /tmp/out/entry.txt
 ## Bounty
 
 - Bounty: https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5
-- Entry: 979 characters (gate: 1–1000), SHA256
-  `3ace20a602afd6703d3808f7e60ac08193e56c212fbf08cfae73a1ea4048a094`
+- Entry: 988 characters (gate: 1–1000), SHA256
+  `68078e2edd605f33b5f30f1840c6055472830580760d59ec400c19e50ffe8df8`
