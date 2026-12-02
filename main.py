@@ -1,3 +1,4 @@
+# Banana Pound Cake — 1 lb each of flour, butter, sugar, eggs, bananas
 """One Pound, One Perfect Banana Cake — entry writer.
 
 Writes the exact recipe text to <MAKEFUN_OUTPUT_DIR>/entry.txt
